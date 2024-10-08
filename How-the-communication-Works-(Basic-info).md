@@ -1,10 +1,10 @@
-How it worked using only ENEL X servers:
+# How it worked using only ENEL X servers:
 ```mermaid
 graph TD;
     JuiceBox-->ENEL_X;
 ```
 
-How it can work with juicepassproxy only getting data and keep using ENEL X servers 
+# How it can work with juicepassproxy only getting data and keep using ENEL X servers 
 ```mermaid
 graph TD;
     JuiceBox-->juicepassproxy;
@@ -13,7 +13,7 @@ graph TD;
     MQTT-->homeassistant;
 ```
 
-How it can work with local control or monitoring using juicepassproxy 
+# How it can work with local control or monitoring using juicepassproxy 
 ```mermaid
 graph TD;
     JuiceBox-->juicepassproxy;
@@ -21,7 +21,7 @@ graph TD;
     MQTT-->homeassistant;
 ```
 
-- How the protocol apparently works
+# How the protocol apparently works
    - at the boot process juicebox try to connect to a directory server to get information about what server should be used
       - if juicebox received a response it tries to use the defined server
       - if not able to get response it uses a standard server
