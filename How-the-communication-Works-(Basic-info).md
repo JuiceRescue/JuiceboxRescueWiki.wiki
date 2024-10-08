@@ -37,3 +37,7 @@ graph TD;
          - Safer value for single device normally is the circuit current
          - Safer value for circuit sharing device is a lower value that can be used by all devices that share the circuit
 
+- UDP port we find that was used by devices (any port can be used as it is just UDP, but here is a reference for port redirects and packet captures analysis) :
+   - 8042
+   - 8043
+   - 8047
