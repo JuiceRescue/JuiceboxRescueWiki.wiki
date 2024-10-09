@@ -1,7 +1,7 @@
 # Legacy
  * Cylinder or metal chassis; if metal chassis, not the 4-screw design
  * Does not use Zentri/Gecko OS
- * PCB version is before 8
+ * PCB version is 8.6 to 8.11 (no side serial/model sticker, PCB version visible only on board)
  * Produced prior to mid-2016
 
 ![](https://web.archive.org/web/20141003160548im_/http://emotorwerks.com/images/JuiceBox/Amazon_Base_productImage_NEW_LOGO.jpg)
@@ -9,10 +9,10 @@
 
 # Generation 1
  * 4-screw metal chassis, either silver (early models) or black (later models; started in early 2017?)
- * May or may not have Wi-Fi (in this generation, "Pro" means "has Wi-Fi")
- * Uses Zentri OS
- * PCB version starts with 8
- * Firmware version string starts with EMWERK-JB_1_1
+ * May or may not have Wi-Fi (in this generation, "Pro" means "has Wi-Fi" - e.g. "JuiceBox 40" and "JuiceBox Classic 40" do not have WiFi)
+ * WiFi module uses ZentriOS with ZAP (PCB 8.14 and newer; version 8.14 and 8.16 may receive ZAP through an update during WiFi setup)
+ * PCB version 8.12 to 8.17
+ * WiFi firmware version string starts with EMWERK-JB_1_1 (ZAP) or EMWERK-JB814 (non-ZAP)
  * Produced beginning in early 2016 and ending in late 2019
 
 |Feature|JuiceBox Pro 32|JuiceBox 40|JuiceBox Pro 40 Lite|JuiceBox Pro 40|JuiceBox Pro 75|
@@ -42,9 +42,9 @@
    * Bluetooth
    * MiFare 13.56 MHz RFID reader
    * CAT-1 LTE
- * Uses Gecko OS (Zentri OS v2)
+ * Uses Gecko OS (ZentriOS v2)
  * PCB version starts with 9
  * Firmware version string starts with EMWERK-JB201
- * Produced beginning in 2019
+ * Produced beginning in early 2020
 
 ![Generation 2 40 Amp](https://web.archive.org/web/20230313163839im_/https://evcharging.enelx.com/images/static/components/com_hikashop/thumbnails/420x420f/new-juicebox-40-1.jpg)
