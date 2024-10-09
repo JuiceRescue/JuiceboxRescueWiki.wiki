@@ -19,7 +19,7 @@
 |-------|---------------|-----------|--------------------|---------------|---------------|
 |Max Power|32A / 7.7 kW|40A / 10 kW|40A / 10 kW|40A / 10 kW|75A / 18 kW|
 |Wi-Fi|Y|N|Y|Y|Y|
-|LED indicator Lights|Y|N|Y|Y|N|
+|LED indicator Lights|Y|N|Y|Y (later models)|N|
 |Power derate via app & dashboard|Y|N|Y|Y|Y|
 |Full app & dashboard charging control (Android & iOS)|Y|N|N|Y|Y|
 |Time of Use configuration|Y|N|N|Y|Y|
