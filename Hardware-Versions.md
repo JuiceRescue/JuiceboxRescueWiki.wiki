@@ -37,7 +37,11 @@
 
 # Generation 2
  * Plastic chassis
- * May or may not have cellular or RFID
+ * Some combination of connectivity:
+   * WiFi (IEEE 801.11b/g/n, 2.4 GHz)
+   * Bluetooth
+   * MiFare 13.56 MHz RFID reader
+   * CAT-1 LTE
  * Uses Gecko OS (Zentri OS v2)
  * PCB version starts with 9
  * Firmware version string starts with EMWERK-JB201
