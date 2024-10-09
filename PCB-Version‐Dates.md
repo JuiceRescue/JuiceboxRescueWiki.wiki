@@ -4,21 +4,23 @@ We don't currently know the production dates for PCB versions. This would be use
 
 Please edit this page to help! Look at the sticker on the side of your JuiceBox, to determine the PCB Version, and the manufacture date. 
 
-## Version 8
+## Version 8 / Generation 1
 
+* 8.12.2
+* 8.12.3
+* 8.12.4
+* 8.12.4-r2
 * 08.14
   * May 11 2016
 * 08.14.01
   * Oct 24 2016
   * Apr 11 2017
+* 8.16
+* 8.17.1
+* 8.17.2
+* 8.17.8
+* 8.17.9
 
-## Version 9
+## Version 9 / Generation 2
 
-
-Legacy:
-8.6, 8.7, 8.10, 8.11
-JB1.x:
-
-JB2.x:
-9.0.1 (........? TBD)
-Not all boards I have, to my knowledge just 8.6, 8.16, countless 8.17.8 and 8.17.9, and a mountain of 9.0.x 
+* 9.0.1
