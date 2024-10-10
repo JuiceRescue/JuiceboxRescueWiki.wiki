@@ -51,6 +51,7 @@ Please edit this page to help! Look at the sticker on the side of your JuiceBox,
   * 09/15/2021
   * 02/09/2022 (branded Jeep)
   * 02/25/2022
+  * 03/08/2022 - 3-phase 32A - Brazil - Made in Mexico
   * 03/30/2022
   * 05/07/2022 - 3-phase 32A - branded Volvo - Brazil - Made in Mexico
   * 07/21/2022
