@@ -51,3 +51,9 @@ We would like to think that most JuiceBoxes will be able to be upgraded or chang
 ## How can I ask more questions, or participate in this group? 
 
 Join us on [Discord](https://discord.gg/rBgbGZsA).
+
+## Disclaimer
+
+This document was produced by a group of volunteers doing our best under a severe time crunch introduced by Enel X Way. By visiting this site and accessing this document, you agree to become bound by the following terms of use. 
+
+In no event will Juice Rescue or the volunteers involved be liable under contract, tort, strict liability, negligence, or any other legal theory with respect to the information provided for any lost profits or special, indirect, incidental, punitive, or consequential damages of any kind whatsoever, substitute goods, or services arising from (a) errors, mistakes, or inaccuracies of content, (b) personal injury or property damage, of any nature whatsoever, resulting from your access to the site and information. Juice Rescue assumes no liability or responsibility for any (1) personal injury or property damage, of any nature whatsoever, resulting from your access to or use of this information, (2) errors or omissions in any content or loss or damage incurred as a result of the use of any content posted or otherwise made available on this site, or (3) user content or the defamatory, offensive, or illegal conduct of any third party.
