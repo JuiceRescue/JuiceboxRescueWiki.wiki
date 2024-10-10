@@ -49,9 +49,13 @@ Yes:
 
 We will not comment on safety, for liability reasons. Continuing to use a JuiceBox on or after October 11, 2024, is strictly at your own risk. 
 
+## I heard that the NHTSA is investigating Enel X Way. Is that true?
+
+Yes. The AP has released an article [here](https://apnews.com/article/nhtsa-juicebox-charger-electric-vehicle-ce68aeff148b7dcd6ed5004ec3afe20c). From the article: "The National Highway Traffic Safety Administration is investigating complaints about some JuiceBox residential electric vehicle chargers after reports of fires and other electrical malfunctions as the manufacturer exits the market."
+
 ## Should I replace my JuiceBox with some other EVSE?
 
-We would like to think that most JuiceBoxes will be able to be upgraded or changed such that they will remain useful for years to come, but it is much too soon to know what will happen long-term. We cannot make any specific recommendations either way (keep or replace).
+We would like to think that most JuiceBoxes will be able to be upgraded or changed such that they will remain useful for years to come, but it is much too soon to know what will happen long-term. We cannot make any specific recommendation.
 
 ## How can I ask more questions, or participate in this group? 
 
