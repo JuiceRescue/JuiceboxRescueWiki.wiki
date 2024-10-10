@@ -8,7 +8,12 @@ That depends. If your JuiceBox depends on Enel X software to work -- such as if 
 
 ## So should I change my settings before they shut down? 
 
-We are hesitant to give advice, because there is risk involved no matter what action you take (including no action). Some people feel that it is the best idea that they don't change anything, and just leave everything alone. Others feel that it is the best idea to shut off any scheduling the might be active, so that you can charge anytime. Also, keep in mind that the maximum current setting will likely be unchangeable once Enel X servers shut down. 
+We are hesitant to give advice, because there is risk involved no matter what action you take (including no action). Some people feel that it is the best idea that they don't change anything, and just leave everything alone. Others feel it is best to verify or set ideal settings before the shutdown occurs – particularly if you use scheduled charging. With that in mind, here are some things to consider:
+
+1. In **Home > Settings > Configuration**, check that **Maximum Capacity** is set to no more than 80% of the electrical circuit’s circuit breaker size (amps). You will not be able to adjust the maximum current after October 11. You should ensure that the maximum capacity setting of your JuiceBox(es) does not exceed the circuit capacity. For example, if you have three JuiceBoxes sharing a 50A circuit, each unit may draw up to 13.3 Amps simultaneously, or one could draw 20A, and two could draw 10A each. It doesn’t matter what the maximum capacity is set to for each JuiceBox, so long as they are equal to or less than 80% of your circuit capacity.
+2. In **Home > Settings > Smart Charging**, consider turning off **Scheduled Charging**. We don’t know what will happen to existing charging schedules when the Enel X servers shut down. We’re afraid that JuiceBoxes may be forever unable to charge, if they were scheduled not to charge at the moment the Enel X servers shut down.
+3. Delete all the vehicles in **My Garage** to disable the charging energy limit. We do not know what will happen to energy limits when the servers go down, and you will lose the ability to make changes afterward.
+4. Numerous parties are working on solutions to regain access and control of JuiceBox features that are going away. These will need your **JuiceBox ID**. In the mobile app, go to **Home > Settings** (near the top of the page) > **JuiceBox Info**, then save the JuiceBox ID and model in case you need them in the future. (These should also be available on a sticker on the side of your JuiceBox, but may be faded and unreadable.)
 
 ## I currently use scheduling. Will that still work?
 
