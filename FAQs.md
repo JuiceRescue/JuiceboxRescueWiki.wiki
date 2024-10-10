@@ -12,7 +12,7 @@ We are hesitant to give advice, because there is risk involved no matter what ac
 
 ## I currently use scheduling. Will that still work?
 
-We suspect that whatever schedule you have set at the time of the Enel X shutdown will remain effective for the remainder of that JuiceBox's life. For example, if you currently have charging scheduled for between 8 PM and 4 AM, we believe that will remain in place after October 11, 2024. That means that if you need to charge at 10 AM on October 12, 2024, you would probably be unable to do so -- because you won't be able to change the schedule. If you would like to try to disable scheduling in the Enel X app before it stops working, you can find that setting at Home -> Settings -> Smart Charging. 
+We recommend that you disable scheduled charging by using the app, at Home -> Settings -> Smart Charging. We don't know what will happen when the Enel X servers shut down, but we are afraid that if your JuiceBox was not scheduled to charge at the time they shut down, it may never be able to charge again. 
 
 ## Can you tell me more about the maximum capacity setting?
 
