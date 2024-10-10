@@ -2,7 +2,7 @@
 
 We don't currently know the production dates for PCB versions. This would be useful knowledge so that we can determine which PCB versions are likely to have the most units in the field. 
 
-Please edit this page to help! Look at the sticker on the side of your JuiceBox, to determine the PCB Version, and the manufacture date. 
+Please edit this page to help! Look at the sticker on the side of your JuiceBox, to determine the PCB Version (Hardware Version), and the manufacture date. 
 
 ## Version 8 / Generation 1
 
