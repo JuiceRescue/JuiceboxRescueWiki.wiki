@@ -1,6 +1,6 @@
 ## What's this all about?
 
-Enel X Way USA, the manufacturer of JuiceBox EVSEs (EVSEs are more commonly known as electric car chargers) [has decided to stop operations in North America](https://www.juiceboxnorthamerica.com/), as of October 11, 2024. This will leave many people -- we suspect hundreds of thousands -- without any means to control their EVSE at home. We believe that this also means that JuiceBox EVSEs in most commercial environments will stop working altogether. This group is attempting to find alternatives to this worst-case scenario. You can read more about us [here](https://juice-rescue.org/).
+On October 2, 2024, Enel X Way USA -- the manufacturer of JuiceBox EVSEs (EVSEs are more commonly known as electric car chargers) [announced their decision to stop operations in North America](https://www.juiceboxnorthamerica.com/) on October 11, 2024. This will leave many people -- we suspect hundreds of thousands -- without any means to control their EVSE. We believe that this also means that JuiceBox EVSEs in most commercial environments will stop working altogether. This group is attempting to find alternatives to this worst-case scenario. You can read more about us [here](https://juice-rescue.org/).
 
 ## Will my JuiceBox stop working on October 11? 
 
