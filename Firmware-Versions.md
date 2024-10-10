@@ -18,4 +18,4 @@
 
 - EMWERK-JB_1_1-1.4.0.28, 2021-04-27T20:39:50Z, ZentriOS-WZ-3.6.4.0
     - send messages with version v07 (protocol version v07)
-    - 2024-10 apparently does not support offline current configuration, after power cycle returns to the current rating
+    - v7 supports persistent offline and run-time online current, uses/reports operating at the offline current (as runtime current) upon first contact with server, but does not explicitly send its offline current rating in every message like protocol v09x (above) does
