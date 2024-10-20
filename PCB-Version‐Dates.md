@@ -17,6 +17,7 @@ Please edit this page to help! Look at the sticker on the side of your JuiceBox,
   * Aug 09 2017
   * Oct 02 2017
   * Dec 09 2017
+  * Dec 18 2017
   * Apr 02 2018
   * Apr 05 2018
   * Apr 30 2018
