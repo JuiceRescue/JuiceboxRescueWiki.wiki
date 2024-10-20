@@ -41,3 +41,10 @@ graph TD;
    - 8042
    - 8043
    - 8047
+
+# How you can make your juicebox talk to juicepassproxy
+- Masquerade all UDP traffic from juicebox sending it to juicepassproxy instead of ENEL X servers
+- Make DNS changes on your network forcing your device use juicepassproxy as ENEL X server
+    - You chave to check which addresses you juicebox is using, normally **jbv1.emotorwerks.com**
+- Change your juicebox to point to your juicepassproxy server
+    - this can be made manually or juicepassproxy can do this using telnet and command **udpc**
