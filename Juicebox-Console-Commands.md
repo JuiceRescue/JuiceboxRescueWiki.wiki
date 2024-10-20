@@ -4,9 +4,12 @@
 ## help
 
 ## get all - List most of device parameters, including network configuration
+- https://docs.silabs.com/gecko-os/2/amw007-w00001/latest/cmd/commands#get
 
 ## list - Show which server Juicebox will use to comunicate
 - the host and port indicated on UDPC line
+- Apparently this command shows the active UDP connection 
+- https://docs.silabs.com/gecko-os/2/amw007-w00001/latest/cmd/commands#stream-list
 ```
 > list
 ! # Type  Info
@@ -16,6 +19,7 @@
 
 ## network_lookup - Test DNS resolution
 - https://github.com/JuiceRescue/juicepassproxy/issues/91#issuecomment-2420092731
+- https://docs.silabs.com/gecko-os/2/amw007-w00001/latest/cmd/commands#network-lookup
 ```
 > network_lookup jvb1.emotorwerks.com
 network_lookup jvb1.emotorwerks.com
