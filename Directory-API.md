@@ -18,4 +18,17 @@ This server returns a JSON response like:
 }
 ```
 
+Another sample response received on 2024-11 for a device in Brazil
+```
+{
+  "control_api_endpoint" : "https://juicenet-prod4.enelx.com",
+  "device_https_endpoint" : "https://juicenet-prod4.enelx.com",
+  "device_ocpp_endpoint" : "https://juicenet-prod4.enelx.com",
+  "device_protocol" : "Both",
+  "device_udp_endpoint" : "juicenet-udp-prod4-exw.enelx.com:9004",
+  "encrypt" : "false"
+}
+```
+
+
 On the Gecko versions, TLS can be disabled and this directory server can be spoofed.
