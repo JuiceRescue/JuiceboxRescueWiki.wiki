@@ -41,6 +41,7 @@ graph TD;
    - 8042
    - 8043
    - 8047
+   - 9004 (found on one device in Brazil 2024-11, ENEL X are probably changing ports)
 
 # How you can make your juicebox talk to juicepassproxy
 - Masquerade all UDP traffic from juicebox sending it to juicepassproxy instead of ENEL X servers
