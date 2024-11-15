@@ -12,3 +12,7 @@ ports:
    - juicepassproxy will try to identify the ip address used, but when running on docker ontainer it can identifify the container IP and not the real host IP
    - in this case you can configure the  correct address using **JPP_HOST** enviroment variable, or change the container network mode to **host** 
 
+- Your juicebox device is using encrypted protocol
+   - When device tsrts it connects to ENEL X Directory Service - https://github.com/JuiceRescue/JuiceboxRescueWiki/wiki/Directory-API
+   - This directory service can enable the encryption for the device
+   - The known way to don't enable encryption is block the juicebox to contact the Directory Server (block all internet access, redirect by DNS, block http/https access)
