@@ -19,7 +19,7 @@ This server returns a JSON response like:
 ```
 
 Another sample response received on 2024-11 for a device in Brazil
-```
+```json
 {
   "control_api_endpoint" : "https://juicenet-prod4.enelx.com",
   "device_https_endpoint" : "https://juicenet-prod4.enelx.com",
