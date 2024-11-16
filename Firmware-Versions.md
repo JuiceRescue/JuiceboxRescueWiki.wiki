@@ -21,5 +21,5 @@ In order to find which firmware version you are running, you can telnet to your 
 
 - EMWERK-JB_1_1-1.4.0.28, 2021-04-27T20:39:50Z, ZentriOS-WZ-3.6.4.0
   - available only on JuiceBox Generation 1
-  - communicates using UDP protocol version v07.
+  - communicates using UDP protocol version v07 and in EU also v08 and (apparently) then encrypted
   - v7 supports persistent offline and run-time online current, uses/reports operating at the offline current (as runtime current) upon first contact with server, but does not explicitly send its offline current rating in every message like protocol v09x (above) does
