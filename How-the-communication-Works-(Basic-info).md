@@ -42,16 +42,17 @@ graph TD;
    - 8042
    - 8043
    - 8047
-   - 9004 (found on one device in Brazil 2024-11, ENEL X are probably changing ports)
+   - 9004 (some devices started using this port and encryption in 2024-11, ENEL X are probably changing configurations)
 
 # DNS hostnames known to being used by juicebox device
    - directory-api.emotorwerks.com - https://github.com/JuiceRescue/JuiceboxRescueWiki/wiki/Directory-API
    - jbv1.emotorwerks.com - default server used by devices 
    - Many variations of this that came from directory server
        - juicenet-udp-prod.enelx.com
-       - juicenet-udp-prod4-exw.enelx.com
-       - juicenet-prod4.enelx.com
+       - juicenet-prod3-usa.enelx.com
        - juicenet-udp-prod3-usa.enelx.com
+       - juicenet-prod4.enelx.com
+       - juicenet-udp-prod4-exw.enelx.com
    - dfu.zentri.com
 
 
