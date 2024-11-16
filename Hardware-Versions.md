@@ -17,7 +17,7 @@
 
 |Feature|JuiceBox Pro 32|JuiceBox 40|JuiceBox Pro 40 Lite|JuiceBox Pro 40|JuiceBox Pro 75|
 |-------|---------------|-----------|--------------------|---------------|---------------|
-|Max Power|32A / 7.7 kW|40A / 10 kW|40A / 10 kW|40A / 10 kW|75A / 18 kW|
+|Max Power|32A / 7.7 kW / 22 KW|40A / 10 kW|40A / 10 kW|40A / 10 kW|75A / 18 kW|
 |Wi-Fi|Y|N|Y|Y|Y|
 |LED indicator Lights|Y|N|Y|Y (later models)|N|
 |Power derate via app & dashboard|Y|N|Y|Y|Y|
