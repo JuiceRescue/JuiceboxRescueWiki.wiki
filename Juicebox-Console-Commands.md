@@ -4,7 +4,7 @@
 ## help
 
 ## get all - List most of device parameters, including network configuration
-- https://docs.silabs.com/gecko-os/2/amw007-w00001/latest/cmd/commands#get
+- https://docs.silabs.com/gecko-os/2/amw007-w00001/latest/cmd/commands
 
 ## list - Show which server Juicebox will use to comunicate
 - the host and port indicated on UDPC line
