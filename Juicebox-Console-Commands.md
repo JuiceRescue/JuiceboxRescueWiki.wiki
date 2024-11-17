@@ -16,6 +16,13 @@
 # 1 FILE  godaddy_ca.pem-1.0.0 (1390, 0)
 # 2 UDPC  juicenet-udp-prod3-usa.enelx.com:8047 (6536)
 ```
+or 
+```
+> list
+! # Type  Info
+`# 0 FILE  webapp/index.html-1.4.0.24 (1995, 0)`
+`# 1 UDPC  jbv1.emotorwerks.com:8042 (10506)`
+```
 
 ## network_lookup - Test DNS resolution
 - https://github.com/JuiceRescue/juicepassproxy/issues/91#issuecomment-2420092731
