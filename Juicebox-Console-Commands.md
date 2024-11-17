@@ -40,3 +40,18 @@ nlo directory-api.emotorwerks.com
 nlo juicenet-udp-prod3-usa.enelx.com
 192.168.0.18
 ```
+
+## set UDPC per Telnet
+```
+$ telnet <IP Juicebox> 2000
+```
+then:
+```
+> set ud c h <IP of your juicepassproxy>
+> save
+
+> set ud c p <Port>
+> save
+
+> reboot
+```
