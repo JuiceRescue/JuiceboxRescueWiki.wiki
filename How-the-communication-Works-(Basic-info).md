@@ -58,10 +58,11 @@ graph TD;
 
 # How you can make your juicebox talk to juicepassproxy 
 - Disable access to internet and masquerade all UDP traffic from juicebox sending it to juicepassproxy instead of ENEL X servers
-    - This will block juicebox to get encryption and dont need DNS changes
+    - This will block juicebox to get encryption mode from directory server and dont need DNS changes
+    - if ENELX stops resolving the default names the local DNS overrride will be necessary
 - Make DNS changes on your network forcing your device use juicepassproxy as ENEL X server
-    - You have to check which addresses you juicebox is using, normally **jbv1.emotorwerks.com**
-    - Set also the **directory-api.emotorwerks.com** to 127.0.0.1 or other invalid IP to block the communication to ENEL X servers
+    - You have to check which addresses you juicebox is using, normally **jbv1.emotorwerks.com** 
+    - Set **directory-api.emotorwerks.com** to 127.0.0.1 or other invalid IP to block the communication to ENEL X servers
 - Change your juicebox to point to your juicepassproxy server
     - this can be made manually or juicepassproxy can do this using telnet and command **udpc**
     - sometimes the juicebox devices return to old configuration, this is not the safest option to be used currently 
