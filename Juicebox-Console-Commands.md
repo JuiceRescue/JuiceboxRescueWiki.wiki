@@ -2,6 +2,7 @@
 
 
 ## help OR ? - On Gen 1 units shows Help options for the ZentriOS Command API ...
+```
   help all        -> Print a list of all Commands and Variables
   help commands   -> Print a list of Commands
   help variables  -> Print a list of readable Variables
@@ -9,7 +10,7 @@
   help <variable> -> Print help for a specific Variable
 
   Additional help is available online at http://docs.zentri.com
-
+```
 ## get all - List most of device parameters, including network configuration
 - https://docs.silabs.com/gecko-os/2/amw007-w00001/latest/cmd/commands
 
